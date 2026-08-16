@@ -152,9 +152,10 @@ a {
 .hero h1 {
   margin: 0 auto;
   max-width: 720px;
-  font-size: clamp(2.4rem, 6vw, 4.2rem);
-  line-height: 1.05;
-  letter-spacing: -0.03em;
+  font-size: clamp(1.4rem, 5vw, 3rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
 }
 
 .hero .subtitle {
@@ -192,8 +193,16 @@ a {
   border: 1px solid var(--border);
 }
 
-.button.hero-cta {
+.hero-ctas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
   margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.button.hero-cta {
   font-size: 1.05rem;
   padding: 1.05rem 1.9rem;
 }
@@ -327,10 +336,10 @@ a {
 /* ---------- 汇率 ---------- */
 .rates-scroll {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 1rem;
-  overflow-x: auto;
   padding: 0.5rem 0 1rem;
-  scrollbar-width: thin;
 }
 
 .rate-card {
