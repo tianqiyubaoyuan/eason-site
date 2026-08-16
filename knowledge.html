@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>知识库 · TradeStart</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-navbar">
+    <div class="container navbar-inner">
+      <a class="logo" href="index.html">TradeStart<span class="dot"></span></a>
+      <nav class="site-nav">
+        <a href="knowledge.html" class="active">知识库</a>
+        <a href="index.html#tools">工具</a>
+        <a href="index.html#about">关于</a>
+      </nav>
+      <div class="search-box">
+        <span>🔍</span>
+        <input type="text" placeholder="搜索术语 / 单证 / 汇率…" aria-label="搜索">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container kb-hero">
+      <p class="eyebrow">知识库 · 全目录</p>
+      <h1>📚 外贸新人扫盲手册</h1>
+      <p class="subtitle">术语 · 单证 · 合规 · 英语 · 汇率 —— 13 篇文章，从 0 到 1 系统扫盲。</p>
+    </section>
+
+    <section class="container kb-layout">
+      <nav class="kb-sidebar" id="kbSidebar"></nav>
+      <div class="kb-main" id="kbMain"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="proof">🚀 已有 1,280+ 外贸新人从这里起步</p>
+    <div class="footer-links">
+      <a href="index.html#about">📧 订阅更新</a>
+      <a href="index.html#about">🤝 服务合作</a>
+      <a href="index.html#about">📢 广告合作</a>
+    </div>
+    <p class="copyright">© 2026 TradeStart · 外贸新人从0到1</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="articles.js"></script>
+  <script src="marked.min.js"></script>
+  <script src="kb.js"></script>
+</body>
+</html>

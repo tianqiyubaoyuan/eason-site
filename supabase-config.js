@@ -1,0 +1,3 @@
+// Supabase 配置（anon key 是公开的，可安全放在前端；切勿放 service_role key）
+const SUPABASE_URL = 'https://xdxrzsqzyhjlvhjocmpm.supabase.co';
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhkeHJ6c3F6eWhqbHZoam9jbXBtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODY4NzAxMjYsImV4cCI6MjEwMjQ0NjEyNn0.canK16lljQCAqnSYoIE3b2GcekOoCP1rXl6JPYTNX_c';
